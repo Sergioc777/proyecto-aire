@@ -39,12 +39,12 @@ if tabla_exc.exists():
     orden_correcto = r["horas_excedencia"].iloc[0] >= r["horas_excedencia"].iloc[-1]
     revisar("Estaciones ordenadas de mayor a menor", orden_correcto, "Revise el orden en 02_explorar.py")
 
-# 3. Revisar si ya existe la presentación en Quarto
+# 3. Revisar si ya existe la presentación en Quarto y Jupyter
 html = RAIZ / "presentacion" / "presentacion_quarto.html"
 if html.exists():
-    print("✅ Presentación HTML generada")
+    print("✅ Presentación Quarto HTML generada")
 else:
-    print("⏳ Presentación HTML aún no generada (siguiente paso)")
+    print("⏳ Presentación Quarto HTML aún no generada (siguiente paso)")
 
 slides_jupyter = RAIZ / "presentacion" / "presentacion.slides.html"
 if slides_jupyter.exists():

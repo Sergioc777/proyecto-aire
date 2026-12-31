@@ -104,7 +104,7 @@ donde $C_{i,t}$ es la concentración horaria de ozono ($\text{O}_3$) en la estac
 |---|---|
 | Registros después de limpiar | 788,997 (de 1,005,518 filas) |
 | Figuras | `excedencias.png` |
-| Presentación | `presentacion/presentacion_quarto.html`, 5 diapositivas |
+| Presentación | `presentacion/presentacion_quarto.html` 5 diapositivas y `presentacion/presentacion.slides.html` (2 diapositivas + notas) |
 
 ### Vista previa de resultados
 
